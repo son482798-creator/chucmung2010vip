@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌹 Chúc Mừng Phụ Nữ Việt Nam 20/10 🌹</title>
+    <style>
+        /* 1. Reset và Font */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #fce4ec 0%, #ff80ab 100%); /* Nền gradient hồng */
+            color: #4a148c;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* 2. Khung chứa chính */
+        .card-container {
+            background-color: rgba(255, 255, 255, 0.95); /* Nền trắng trong suốt */
+            padding: 40px 60px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            max-width: 700px;
+            width: 90%;
+            transform: scale(0.9); /* Bắt đầu nhỏ */
+            animation: slideIn 1s forwards cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Hiệu ứng bật ra */
+        }
+
+        /* 3. Tiêu đề và biểu tượng */
+        .icon {
+            font-size: 50px;
+            margin-bottom: 20px;
+            display: inline-block;
+            color: #e91e63;
+            animation: beat 1.5s infinite;
+        }
+        h1 {
+            color: #c2185b; /* Hồng đậm */
+            font-size: 3em;
+            margin-bottom: 5px;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            color: #880e4f;
+            font-size: 1.8em;
+            margin-top: 0;
+            margin-bottom: 30px;
+        }
+
+        /* 4. Nội dung lời chúc */
+        .message-box {
+            background-color: #f8bbd0; /* Nền lời chúc */
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 5px solid #d81b60;
+            margin-bottom: 25px;
+        }
+        p {
+            font-size: 1.15em;
+            line-height: 1.8;
+            color: #311b92;
+            opacity: 0;
+            animation: fadeInText 0.5s forwards; /* Hiệu ứng chữ hiện ra */
+        }
+        /* Tạo độ trễ cho từng đoạn văn */
+        p:nth-child(1) { animation-delay: 1.2s; }
+        p:nth-child(2) { animation-delay: 1.7s; }
+        p:nth-child(3) { animation-delay: 2.2s; }
+        p:nth-child(4) { animation-delay: 2.7s; }
+
+        .signature {
+            margin-top: 30px;
+            font-style: italic;
+            font-weight: 600;
+            color: #00897b;
+            font-size: 1.2em;
+            border-top: 2px dashed #ff80ab;
+            padding-top: 10px;
+        }
+
+        /* 5. Keyframes (Hiệu ứng) */
+        @keyframes slideIn {
+            0% { transform: scale(0.9) translateY(50px); opacity: 0; }
+            100% { transform: scale(1) translateY(0); opacity: 1; }
+        }
+
+        @keyframes beat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.15); }
+        }
+
+        @keyframes fadeInText {
+            to { opacity: 1; }
+        }
+
+        /* 6. Hiệu ứng pháo hoa nhẹ (Ngẫu hứng) */
+        .firework {
+            position: absolute;
+            width: 5px;
+            height: 5px;
+            border-radius: 50%;
+            background: gold;
+            opacity: 0;
+            animation: fireworkFly 4s infinite;
+        }
+        .firework:nth-child(1) { top: 10%; left: 10%; animation-delay: 0s; }
+        .firework:nth-child(2) { top: 20%; right: 15%; animation-delay: 1s; background: violet; }
+        .firework:nth-child(3) { bottom: 10%; left: 30%; animation-delay: 2s; background: lightblue; }
+
+        @keyframes fireworkFly {
+            0% { transform: translateY(0); opacity: 1; }
+            50% { transform: translateY(-50px) scale(1.5); opacity: 0.5; }
+            100% { transform: translateY(0); opacity: 0; }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="firework"></div>
+    <div class="firework"></div>
+    <div class="firework"></div>
+
+    <div class="card-container">
+        <div class="icon">💖</div>
+        <h1>20/10: NGÀY PHỤ NỮ VIỆT NAM</h1>
+        <h2>Tập thể lớp 12a7 kính chúc Cô giáo và các bạn nữ!</h2>
+
+        <div class="message-box">
+            <p>🌹 Gửi đến **Cô giáo** kính mến, người đã thắp lên ngọn lửa tri thức và chắp cánh ước mơ cho chúng em. Chúc Cô luôn mạnh khỏe, rạng rỡ và tràn đầy niềm vui!</p>
+
+            <p>🌷 Gửi đến **tất cả các bạn nữ** xinh đẹp, tài năng của lớp, những người mang đến sự duyên dáng và ấm áp. Chúc các bạn luôn tự tin, đạt được mọi mục tiêu học tập và cuộc sống.</p>
+
+            <p>✨ Cảm ơn Cô và các bạn đã tô điểm cho tập thể lớp mình thêm rực rỡ và gắn kết. Chúc mọi điều tốt đẹp nhất sẽ đến với phái đẹp của chúng ta!</p>
+
+            <p style="font-weight: bold; color: #d81b60; animation-delay: 3.2s;">HAPPY VIETNAMESE WOMEN'S DAY!</p>
+        </div>
+
+        <div class="signature">
+            Thân ái, từ các bạn nam lớp [12a7]
+        </div>
+    </div>
+</body>
+</html>
